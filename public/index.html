@@ -7,5 +7,32 @@
 </head>
 <body>
     <div id="root"></div>
+    <script>
+        // Git commands to show status, current branch, and recent commits
+        console.log('Git Status:');
+        console.log('-------------');
+        console.log('git status');
+        
+        console.log('\nCurrent Branch:');
+        console.log('-------------');
+        console.log('git branch --show-current');
+        
+        console.log('\nRecent Commits:');
+        console.log('-------------');
+        console.log('git log --oneline -n 5');
+        
+        // Suggested code changes
+        console.log('\nSuggested Code Changes:');
+        console.log('-------------');
+        console.log('git add .');
+        console.log('git commit -m "Initial commit"');
+        console.log('git branch -M main');
+        console.log('git fetch origin');
+        console.log('git pull --rebase origin main');
+        console.log('# resolve conflicts if any, then:');
+        console.log('# git add <files>');
+        console.log('# git rebase --continue');
+        console.log('git push --force origin main');
+    </script>
 </body>
 </html>
